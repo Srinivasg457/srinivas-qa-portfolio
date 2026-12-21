@@ -1149,4 +1149,15 @@ a {
               0 18px 45px rgba(0, 0, 0, 0.45);
   margin: 28px 0 22px;
 }
+
+.corner-photo {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--cyan);
+  flex-shrink: 0;
+}
+.header { gap: 20px; }
+.nav, .menu-toggle { margin-left: auto; }
 }
