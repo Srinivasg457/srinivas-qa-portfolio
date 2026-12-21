@@ -248,6 +248,7 @@ function App() {
             </div>
 
             <h1>Srinivas G</h1>
+            <img className="profile-photo" src="/photo.jpeg" alt="Srinivas G" />
 
             <h2>
               Software Test Engineer <em>—</em>
